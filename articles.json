@@ -791,5 +791,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Post-Purchase Upsells Work Because the Customer Already Said Yes",
+    "slug": "dtc-post-purchase-upsells-work",
+    "meta_description": "Top DTC brands use post-purchase upsells to add 10 to 30 percent on top of AOV without hurting conversion. Here's what to offer, price, and measure.",
+    "date": "November 28, 2026",
+    "date_iso": "2026-11-28",
+    "author": "Nina Patel",
+    "image": "https://images.pexels.com/photos/6633805/pexels-photo-6633805.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "baymard.com",
+      "bain.com",
+      "shopify.dev"
+    ],
+    "posted_iso": "2026-11-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
