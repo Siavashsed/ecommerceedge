@@ -809,5 +809,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Why $97 Quietly Beats $99 on Most Product Pages",
+    "slug": "why-97-beats-99-pricing",
+    "meta_description": "Why $97 often outconverts $99 in DTC, what the pricing research says, and how to test it on your own store without fooling yourself.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Nina Patel",
+    "image": "https://images.pexels.com/photos/5632395/pexels-photo-5632395.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "academic.oup.com",
+      "link.springer.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Apple's iOS 14 Privacy Prompt Will Break Your Facebook Ads",
+    "slug": "ios-14-privacy-prompt-dtc-ads",
+    "meta_description": "Apple's iOS 14 tracking prompt is coming. Here's what it means for DTC ad attribution, and the first-party data moves to make before it lands.",
+    "date": "October 12, 2020",
+    "date_iso": "2020-10-12",
+    "author": "Nina Patel",
+    "image": "https://images.pexels.com/photos/6613956/pexels-photo-6613956.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "developer.apple.com",
+      "census.gov"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
