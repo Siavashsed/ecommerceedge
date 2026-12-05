@@ -882,5 +882,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Referral Loops Cut CAC Only When You Pay After the Sale",
+    "slug": "referral-loops-reduce-customer-acquisition-cost",
+    "meta_description": "Referral loops can cut customer acquisition cost by half, but only if the reward, timing and tracking are right. Here's what worked across my store launches.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Nina Patel",
+    "image": "https://images.pexels.com/photos/4920949/pexels-photo-4920949.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nielsen.com",
+      "journals.sagepub.com"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
