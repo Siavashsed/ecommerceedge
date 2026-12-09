@@ -951,5 +951,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Black Friday Campaign Doesn't Need 30% Off to Win",
+    "slug": "black-friday-without-deep-discounts",
+    "meta_description": "Run a profitable Black Friday campaign without deep discounting. Bundles, early access and margin math from a Shopify Plus consultant.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Nina Patel",
+    "image": "https://images.pexels.com/photos/5632403/pexels-photo-5632403.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "adobe.com",
+      "baymard.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Meta's $10 Billion Warning Just Rewrote Your Ad Budget",
+    "slug": "meta-10-billion-ios-warning-dtc",
+    "meta_description": "Meta says Apple's tracking changes will cost it $10 billion in 2022. Here's what that means for DTC ad spend, attribution and first-party data.",
+    "date": "January 23, 2022",
+    "date_iso": "2022-01-23",
+    "author": "Theo Bramhall",
+    "image": "https://images.pexels.com/photos/8518852/pexels-photo-8518852.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "flurry.com",
+      "baymard.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
