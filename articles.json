@@ -987,5 +987,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Most Shopify Stores Don't Need Headless. Here's the Exception",
+    "slug": "shopify-to-headless-commerce-when",
+    "meta_description": "When to move from Shopify to headless commerce, and when a theme fix wins. Real costs, one clear test, and the signs you've outgrown your storefront.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Nina Patel",
+    "image": "https://images.pexels.com/photos/34804004/pexels-photo-34804004.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "shopify.dev",
+      "deloitte.com",
+      "baymard.com"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
