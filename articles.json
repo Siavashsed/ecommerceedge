@@ -1005,5 +1005,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Second Order Is Won or Lost in 30 Days",
+    "slug": "retention-marketing-playbook-repeat-customers",
+    "meta_description": "A practical retention marketing playbook for DTC stores: fix the first 30 days, time flows to product use, and stop discounting your repeat rate.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Siavash Sadighi",
+    "image": "https://images.pexels.com/photos/8931719/pexels-photo-8931719.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "hbr.org",
+      "bain.com"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
