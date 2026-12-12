@@ -1022,5 +1022,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Customer Lifetime Value Is Probably Fiction, So Fix the Math",
+    "slug": "customer-lifetime-value-dtc-founders",
+    "meta_description": "Customer lifetime value for DTC founders: use gross profit, 12-month cohorts and a CAC payback check instead of the revenue guess most dashboards give you.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Nina Patel",
+    "image": "https://images.pexels.com/photos/39190498/pexels-photo-39190498.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "hbr.org",
+      "knowledge.wharton.upenn.edu"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
