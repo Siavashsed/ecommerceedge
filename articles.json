@@ -1073,5 +1073,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Five Reviews Can Lift Conversion 270%, Yet Most Stores Bury Them",
+    "slug": "reviews-ugc-conversions-lower-returns",
+    "meta_description": "Where you place reviews and customer photos matters more than how many you have. Here's how to lift conversions and cut returns with what shoppers already wrote.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Theo Bramhall",
+    "image": "https://images.pexels.com/photos/6169054/pexels-photo-6169054.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "spiegel.medill.northwestern.edu",
+      "nrf.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Shopify Magic Writes Your Descriptions. It Won't Sell Them.",
+    "slug": "shopify-magic-launch-2023-conversion-reality",
+    "meta_description": "Shopify Magic arrived in the Summer '23 Edition. Here's what it does, what stores misread, and where your conversion gains still have to come from.",
+    "date": "March 09, 2023",
+    "date_iso": "2023-03-09",
+    "author": "Theo Bramhall",
+    "image": "https://images.pexels.com/photos/36730468/pexels-photo-36730468.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "shopify.com",
+      "baymard.com",
+      "reuters.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
