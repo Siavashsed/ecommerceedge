@@ -1109,5 +1109,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "SMS Marketing Pays Only When Consent and Segments Come First",
+    "slug": "sms-marketing-ecommerce-compliance-playbook",
+    "meta_description": "SMS marketing for ecommerce works when consent is clean and segments are tight. Here's the compliance and revenue playbook I use with DTC brands.",
+    "date": "December 21, 2026",
+    "date_iso": "2026-12-21",
+    "author": "Nina Patel",
+    "image": "https://images.pexels.com/photos/32072184/pexels-photo-32072184.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fcc.gov",
+      "ctia.org"
+    ],
+    "posted_iso": "2026-12-21",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
