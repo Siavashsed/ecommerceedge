@@ -1126,5 +1126,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Fix the $9 Shipping Surprise Before You Buy Another Click",
+    "slug": "shopify-conversion-fix-shipping-surprise",
+    "meta_description": "Raise your Shopify conversion rate without paid ads by fixing shipping surprises, slow mobile pages, thin product proof and checkout friction.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Theo Bramhall",
+    "image": "https://images.pexels.com/photos/7703651/pexels-photo-7703651.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "baymard.com",
+      "spiegel.medill.northwestern.edu",
+      "web.dev"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
