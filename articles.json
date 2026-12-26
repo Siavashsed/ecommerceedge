@@ -1144,5 +1144,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Product Page Is Losing Buyers Below a Pretty Photo",
+    "slug": "product-page-conversion-killers-examples",
+    "meta_description": "Product page elements that kill conversions, with examples: hidden shipping costs, vague sizing, weak reviews, slow apps and buried buy buttons.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Nina Patel",
+    "image": "https://images.pexels.com/photos/36812954/pexels-photo-36812954.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "baymard.com",
+      "nrf.com",
+      "spiegel.medill.northwestern.edu",
+      "web.dev"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Amazon Wants Your Checkout. Test Buy with Prime Before Surrendering It",
+    "slug": "buy-with-prime-2022-dtc-checkout",
+    "meta_description": "Buy with Prime puts Amazon checkout on your store. What the April 2022 launch means for DTC conversion, margin and customer data.",
+    "date": "August 21, 2022",
+    "date_iso": "2022-08-21",
+    "author": "Theo Bramhall",
+    "image": "https://images.pexels.com/photos/9304434/pexels-photo-9304434.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "press.aboutamazon.com",
+      "aboutamazon.com",
+      "baymard.com"
+    ],
+    "posted_iso": "2026-12-25",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
