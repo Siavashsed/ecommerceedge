@@ -1182,5 +1182,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The Best Post-Purchase Upsell Is Usually the Boring One",
+    "slug": "dtc-post-purchase-upsells-boring-offer",
+    "meta_description": "How top DTC brands use post-purchase upsells: one relevant offer, shown after payment, judged on profit per order instead of take rate.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Theo Bramhall",
+    "image": "https://images.pexels.com/photos/6214476/pexels-photo-6214476.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "baymard.com",
+      "hbr.org",
+      "mckinsey.com",
+      "shopify.dev"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
