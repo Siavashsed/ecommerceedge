@@ -1201,5 +1201,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "97 Beats 99 on My Stores, but the $2 Isn't Free",
+    "slug": "97-vs-99-pricing-two-dollars",
+    "meta_description": "Why 97 beats 99 as a default for many DTC products, the margin math behind that $2, and the cases where 99 should stay.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Nina Patel",
+    "image": "https://images.pexels.com/photos/7957741/pexels-photo-7957741.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "link.springer.com",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
