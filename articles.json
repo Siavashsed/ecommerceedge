@@ -1218,5 +1218,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your $39 Subscription Box Might Not Break Even Until Month Eight",
+    "slug": "profitable-subscription-box-math-first",
+    "meta_description": "Build a profitable subscription box by pricing for churn first. Real unit math, launch steps and the retention fixes that protect your margin.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Aisha Williams",
+    "image": "https://images.pexels.com/photos/7289708/pexels-photo-7289708.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "mckinsey.com",
+      "ftc.gov"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
