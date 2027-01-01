@@ -1278,5 +1278,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A 5% Referral Loop Barely Dents Your CAC. Fix That.",
+    "slug": "referral-loops-lower-cac-math",
+    "meta_description": "Referral loops cut customer acquisition cost only when share rate and timing work. Here's the math, the ask and the fraud fix.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Theo Bramhall",
+    "image": "https://images.pexels.com/photos/36072678/pexels-photo-36072678.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "journals.sagepub.com",
+      "nielsen.com",
+      "ftc.gov"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Instagram Wants Your Checkout, and 23 Brands Just Said Yes",
+    "slug": "instagram-checkout-2019-brand-tradeoff",
+    "meta_description": "Instagram Checkout launched in March 2019. What it means for your conversion rate, your customer data, and your Shopify store.",
+    "date": "March 27, 2019",
+    "date_iso": "2019-03-27",
+    "author": "Pia Holzer",
+    "image": "https://images.pexels.com/photos/6214156/pexels-photo-6214156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "about.instagram.com",
+      "baymard.com",
+      "census.gov"
+    ],
+    "posted_iso": "2027-01-01",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
