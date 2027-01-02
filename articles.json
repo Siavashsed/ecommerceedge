@@ -1315,5 +1315,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Bestseller May Be Losing You $4 on Every New Customer",
+    "slug": "most-profitable-first-dtc-product",
+    "meta_description": "Find your most profitable first product for DTC customer acquisition using contribution margin, CAC and 90-day repeat data, not revenue.",
+    "date": "January 02, 2027",
+    "date_iso": "2027-01-02",
+    "author": "Jake Morrison",
+    "image": "https://images.pexels.com/photos/9853467/pexels-photo-9853467.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nrf.com",
+      "baymard.com",
+      "census.gov"
+    ],
+    "posted_iso": "2027-01-02",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
